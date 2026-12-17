@@ -1,0 +1,14 @@
+cookies/
+chrome_extensions/
+igx_db.json
+igx_users.json
+igx_sess.json
+igx_presets.json
+igx_account_state.json
+igx_proxy_state.json
+*.log
+.env
+__pycache__/
+*.pyc
+proxies.txt
+image.jpg
