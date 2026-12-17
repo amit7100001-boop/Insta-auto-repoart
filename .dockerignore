@@ -1,0 +1,16 @@
+git
+.gitignore
+.env
+*.log
+__pycache__
+*.pyc
+*.pyo
+.venv
+venv
+node_modules
+.DS_Store
+cookies
+chrome_extensions
+igx_*.json
+proxies.txt
+image.j
